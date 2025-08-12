@@ -1,0 +1,210 @@
+.full {
+    height: 1000px;
+    border: black 5px solid;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* padding-left: 290px; */
+    align-items: center;
+    background-color: grey;
+}
+
+.t {
+    /* border: 2px solid black; */
+    width: 700px;
+    height: 80px;
+    margin-bottom: 10px;
+    font-size: 50px;
+    padding-left: 250px;
+    padding-top: 10px;
+}
+
+.robo {
+    border: 2px black solid;
+    width: 1300px;
+    height: 800px;
+    background-color: rosybrown;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.part {
+    padding-top: 30px;
+    height: 250px;
+    width: 1200px;
+    background-color: rosybrown;
+    /* border: 2px black solid; */
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.head {
+    /* border: 2px black solid; */
+    background-color: rgb(233, 10, 95);
+    height: 180px;
+    width: 300px;
+    padding-top: 50px;
+    border-radius: 200px 200px 0px 0px;
+    display: flex;
+    justify-content: space-around;
+    align-items: end;
+    padding-bottom: 40px;
+    
+
+}
+
+.eye {
+    height: 30px;
+    width: 30px;
+    border-radius: 100%;
+    background-color: white;
+}
+
+.h {
+    width: 50px;
+    height: 200px;
+    border-radius: 50px;
+    background-color: rgb(233, 10, 95);
+}
+
+.body {
+    width: 300px;
+    height: 250px;
+    background-color: rgb(233, 10, 95);
+    margin-top: 20px;
+    border-radius: 50px 50px 0px 0px;
+    
+}
+
+.l {
+    width: 50px;
+    height: 200px;
+    border-radius: 50px;
+    background-color: rgb(233, 10, 95);
+    position: relative;
+    bottom: 100px;
+}
+.robo:hover .head{
+    animation: head 2s infinite;
+}
+.robo:hover .body{
+    animation: body 2s infinite;
+}
+
+.robo:hover .lh {
+        animation: lh 2s infinite;
+    }
+
+.robo:hover .rh {
+        animation: rh 2s infinite;
+    }
+
+.robo:hover .rl {
+        animation: rl 2s infinite;
+    }
+
+.robo:hover .ll {
+        animation: ll 2s infinite;
+    }
+
+/* Animations */
+
+    /* head */
+    @keyframes head {
+        0% {
+            transform: translateX(50px);
+        }
+
+        50% {
+            transform: translateX(-100px);
+            width: 400px;
+        }
+
+        100% {
+            transform: translateX(10px);
+        }
+    }
+
+    /* Body */
+    @keyframes body {
+        100% {
+            transform: rotate(180deg);
+            border-radius: 50px;
+        }
+    }
+
+    /* hand */
+    
+
+    @keyframes lh {
+        0% {
+            transform-origin: top center;
+            transform: rotate(0deg);
+        }
+
+        50% {
+            transform-origin: top center;
+            transform: rotate(90deg);
+        }
+
+        100% {
+            transform-origin: top center;
+            transform: rotate(0deg);
+        }
+    }
+
+    @keyframes rh {
+        0% {
+            transform-origin: top center;
+            transform: rotate(0deg);
+        }
+
+        50% {
+            transform-origin: top center;
+            transform: rotate(-90deg);
+        }
+
+        100% {
+            transform-origin: top center;
+            transform: rotate(0deg);
+        }
+    }
+
+    
+
+    @keyframes rl {
+        0% {
+
+            transform: rotate(0deg);
+        }
+
+        50% {
+
+            transform: rotate(20deg);
+        }
+
+        100% {
+
+            transform: rotate(0deg);
+        }
+    }
+
+    @keyframes ll {
+        0% {
+
+            transform: rotate(0deg);
+        }
+
+        50% {
+
+            transform: rotate(-20deg);
+        }
+
+        100% {
+
+            transform: rotate(0deg);
+        }
+    }
